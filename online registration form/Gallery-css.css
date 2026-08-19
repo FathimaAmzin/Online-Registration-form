@@ -1,0 +1,53 @@
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.gallery{
+    width:80%;
+    margin:auto;
+    text-align:center;
+    padding-top:50px;
+    
+    }
+
+.gallery-col{
+    flex-basis: 5%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    text-align: left;
+    background-color: #adabab;
+}   
+
+.row{
+    margin-top:5% ;
+    display: flex;
+    justify-content: space-between;
+
+}
+.gallery-col img{
+    width:250px;
+    border-radius: 10px;
+    background: rgb(251, 248, 248);
+}
+.gallery-col:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.6);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: black;
+    color: #fff;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}

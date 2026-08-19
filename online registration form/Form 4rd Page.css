@@ -1,0 +1,37 @@
+Fieldset {
+    Border: 2px solid   #880e4f;
+    Padding: 20px;
+    Border-radius: 5px;
+    Background-color: #ffffff;
+   }
+   Legend {
+    Font-size: 1.5em;
+    Font-weight: bold;
+}
+select, textarea {
+    Width: 99%;
+    Padding: 10px;
+    Margin-bottom: 15px;
+    Border: 1px solid  #880e4f;
+    Border-radius: 6px;
+    font-size: 1em;
+    background-color:  #ffebee;
+}
+Button {
+    Background-color:  #880e4f;
+    Color: white;
+    Padding: 10px 15px;
+    Border: none;
+    Border-radius: 5px;
+    Cursor: pointer;
+
+   }
+   .btn{
+    text-align: right;
+   }
+   .btn1{
+    text-align: center;
+   }
+   .styled-link{
+    color: white;
+   }

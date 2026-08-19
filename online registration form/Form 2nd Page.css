@@ -1,0 +1,69 @@
+Fieldset {
+    Border: 2px solid   #880e4f;
+    Padding: 20px;
+    Border-radius: 5px;
+    Background-color: #ffffff;
+   }
+Label {
+    Display: block;
+    Margin-bottom: 8px;
+    font-size: 2.5ch;
+    font-weight: bold;
+   }
+select, textarea {
+    Width: 99%;
+    Padding: 10px;
+    Margin-bottom: 15px;
+    Border: 1px solid  #880e4f;
+    Border-radius: 6px;
+    font-size: 1em;
+    background-color: #ffebee;
+
+   }
+Legend {
+    Font-size: 1.5em;
+    Font-weight: bold;
+}
+table{
+    width: 50%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    border-radius: 6px;
+}
+td , th{
+    border: 1px solid  #880e4f;
+    padding: 10px;
+    text-align: center;
+    font-size: 1.3em;
+}
+tr:nth-child(even){
+    background-color: #ffebee;
+}
+Input, select, textarea {
+    Width: 99%;
+    Padding: 6px;
+    Margin-bottom: 15px;
+    Border: 1px solid  #880e4f;
+    Border-radius: 6px;
+    font-size: 1em;
+    text-align: center;
+    
+}
+Button {
+    Background-color:  #880e4f;
+    Color: white;
+    Padding: 10px 15px;
+    Border: none;
+    Border-radius: 5px;
+    Cursor: pointer;
+
+   }
+   .btn{
+    text-align: right;
+   }
+   .btn1{
+    text-align: center;
+   }
+   .styled-link{
+    color: white;
+   }

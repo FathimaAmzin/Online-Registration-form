@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+
+</head>
+<body>
+<style>
+  *{
+
+margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Georgia', serif;
+  
+}
+
+body{
+ 
+display: flex;
+align-items: center;
+background-image: url(Image/Collection\ 01.jpg);
+background-repeat: no-repeat;
+
+}
+
+.contact-form {
+margin-left: 550px;
+width: 100%;
+margin-top: 150px;
+max-width: 400px;
+padding: 20px;
+border-radius: 10px;
+Background: transparent;
+Border: 2px solid rgba(226, 18, 171, 0.785);
+Backdrop-filter:blur(15px);
+Box-shadow: 0 0 10px rgba(243, 54, 155, 0.881);
+}
+
+.contact-form h2 {
+text-align: center;
+margin-bottom: 20px;
+color: black;
+font-weight: bold;
+}
+
+.contact-form label {
+display: block;
+margin: 15px 0 5px;
+color: black;
+font-weight: bold;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+width: 100%;
+padding: 10px;
+margin: 5px 0 10px;
+border: 1px solid #ccc;
+border-radius: 10px;
+}
+
+.contact-form button {
+width: 100%;
+padding: 10px;
+background-color: #d62828;
+color: #fff;
+border: none;
+border-radius: 4px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.contact-form button:hover {
+background-color:  rgb(192, 15, 80);
+}
+
+</style>
+
+<div class="contact-form">
+  <h2>Contact Us</h2>
+  <form action="#" method="POST">
+    <label for="contact-name">Full Name</label>
+    <input type="text" id="contact-name" name="contact-name" required>
+
+    <label for="contact-email">Email Address</label>
+    <input type="email" id="contact-email" name="contact-email" required>
+
+    <label for="contact-message">Message</label>
+    <textarea id="contact-message" name="contact-message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+</div>
+
+</body>
+</html>

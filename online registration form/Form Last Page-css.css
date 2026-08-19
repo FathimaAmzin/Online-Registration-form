@@ -1,0 +1,57 @@
+Fieldset {
+    Border: 2px solid   #880e4f;
+    Padding: 20px;
+    Border-radius: 5px;
+    Background-color: #ffffff;
+   }
+Label {
+    Display: block;
+    Margin-bottom: 8px;
+    font-size: 2.5ch;
+    font-weight: bold;
+   }
+Legend {
+    Font-size: 1.5em;
+    Font-weight: bold;
+}
+Button {
+    Background-color:  #880e4f;
+    Color: white;
+    Padding: 10px 15px;
+    Border: none;
+    Border-radius: 5px;
+    Cursor: pointer;
+
+   }
+   .btn{
+    text-align: right;
+   }
+   .btn1{
+    text-align: center;
+   }
+   .styled-link{
+    color: white;
+   }
+   
+   .feature-img{
+    height: 50%;
+    position: absolute;
+    bottom: 1;
+    right: 1px;
+}
+.feature-01-img{
+    height: 43%;
+    position: absolute;
+    bottom: 1;
+    left: 1px;
+}
+
+footer {
+    text-align: center;
+    padding: 8px;
+    background:#880e4f;
+    color: #fff;
+    position: relative;
+    bottom: -11.5rem;
+    width: 100%;
+}
